@@ -232,11 +232,11 @@ researchers:
 
 
 staff:
-  - name: "선하은 행정별정"
-    designation: >
-      Sun Ha Eun
+  # - name: "선하은 행정별정"
+  #   designation: >
+  #     Sun Ha Eun
        
-    image: "/assets/images/member/researcher/증명사진_선하은.webp"
+  #   image: "/assets/images/member/researcher/증명사진_선하은.webp"
 
 
 ############################## Students ##########################
@@ -522,8 +522,8 @@ students:
 
 interns: 
 
-  - name: "손민기 (자체인턴)"
-    image: "/assets/images/member/students/증명사진_손민기.webp"
+  # - name: "손민기 (자체인턴)"
+  #   image: "/assets/images/member/students/증명사진_손민기.webp"
 
   - name: "차민경 (행정인턴)"
     image: "/assets/images/member/students/증명사진_차민경.webp"
